@@ -9,7 +9,7 @@
   "devDependencies": {
     "@playwright/test": "1.55.0",
     "prettier": "3.6.2",
-    "promptfoo": "0.118.0"
+    "promptfoo": "0.128.0"
   },
   "scripts": {
     "pw:smoke": "node scripts/pw_smoke.mjs"
