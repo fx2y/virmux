@@ -7,6 +7,7 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+	"sync"
 	"sync/atomic"
 	"syscall"
 	"testing"
@@ -220,8 +221,9 @@ func TestExtractLostCounters(t *testing.T) {
 func TestWaitMachineWithWatchdogKillsUnresponsiveMachine(t *testing.T) {
 	t.Parallel()
 	fm := &fakeWatchdogMachine{
-		pid:     4242,
-		waitErr: context.DeadlineExceeded,
+		pid:      4242,
+		waitErr:  context.DeadlineExceeded,
+		waitDone: make(chan struct{}),
 	}
 	var events []Event
 	var killed atomic.Bool
@@ -421,22 +423,30 @@ func (f *fakeBooter) Start(_ context.Context, req sessionBootRequest) (*session,
 }
 
 type fakeWatchdogMachine struct {
+	mu       sync.Mutex
 	pid      int
 	waitErr  error
 	waitDone chan struct{}
 }
 
-func (f *fakeWatchdogMachine) Wait(ctx context.Context) error {
+func (f *fakeWatchdogMachine) doneChan() chan struct{} {
+	f.mu.Lock()
+	defer f.mu.Unlock()
 	if f.waitDone == nil {
 		f.waitDone = make(chan struct{})
 	}
+	return f.waitDone
+}
+
+func (f *fakeWatchdogMachine) Wait(ctx context.Context) error {
+	ch := f.doneChan()
 	select {
 	case <-ctx.Done():
 		if f.waitErr != nil {
 			return f.waitErr
 		}
 		return ctx.Err()
-	case <-f.waitDone:
+	case <-ch:
 		if f.waitErr != nil {
 			return f.waitErr
 		}
@@ -447,6 +457,8 @@ func (f *fakeWatchdogMachine) Wait(ctx context.Context) error {
 func (f *fakeWatchdogMachine) PID() (int, error) { return f.pid, nil }
 
 func (f *fakeWatchdogMachine) unblockWait() {
+	f.mu.Lock()
+	defer f.mu.Unlock()
 	if f.waitDone == nil {
 		return
 	}
