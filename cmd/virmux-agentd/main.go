@@ -9,8 +9,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/haris/virmux/internal/agentd/server"
-	"github.com/haris/virmux/internal/agentd/tools"
+	"github.com/fx2y/virmux/internal/agentd/server"
+	"github.com/fx2y/virmux/internal/agentd/tools"
 	mdvsock "github.com/mdlayher/vsock"
 )
 

@@ -11,8 +11,8 @@ import (
 	"sort"
 	"strings"
 
-	skillpkg "github.com/haris/virmux/internal/skill"
-	skilljudge "github.com/haris/virmux/internal/skill/judge"
+	skillpkg "github.com/fx2y/virmux/internal/skill"
+	skilljudge "github.com/fx2y/virmux/internal/skill/judge"
 	yaml "gopkg.in/yaml.v2"
 )
 

@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/haris/virmux/internal/store"
+	"github.com/fx2y/virmux/internal/store"
 )
 
 func TestExportImportDeterministicRoundTrip(t *testing.T) {

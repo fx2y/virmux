@@ -11,10 +11,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/haris/virmux/internal/agent"
-	"github.com/haris/virmux/internal/skill/research"
-	"github.com/haris/virmux/internal/store"
-	"github.com/haris/virmux/internal/vm"
+	"github.com/fx2y/virmux/internal/agent"
+	"github.com/fx2y/virmux/internal/skill/research"
+	"github.com/fx2y/virmux/internal/store"
+	"github.com/fx2y/virmux/internal/vm"
 	yaml "gopkg.in/yaml.v2"
 )
 

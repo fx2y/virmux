@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	skillpkg "github.com/haris/virmux/internal/skill"
+	skillpkg "github.com/fx2y/virmux/internal/skill"
 )
 
 func TestRankCandidatesTriggersAtThreeWithPassRate(t *testing.T) {

@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/haris/virmux/internal/skill/judge"
-	"github.com/haris/virmux/internal/skill/run"
+	"github.com/fx2y/virmux/internal/skill/judge"
+	"github.com/fx2y/virmux/internal/skill/run"
 )
 
 type RuleResult struct {

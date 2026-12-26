@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/haris/virmux/internal/store"
-	"github.com/haris/virmux/internal/trace"
+	"github.com/fx2y/virmux/internal/store"
+	"github.com/fx2y/virmux/internal/trace"
 )
 
 func TestLoadFixtureShellExecCmdShortcut(t *testing.T) {

@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"sort"
 
-	"github.com/haris/virmux/internal/trace"
-	trpc "github.com/haris/virmux/internal/transport/rpc"
+	"github.com/fx2y/virmux/internal/trace"
+	trpc "github.com/fx2y/virmux/internal/transport/rpc"
 )
 
 func buildToolResultPayload(runDir string, req trpc.Request, res trpc.Response) (map[string]any, error) {

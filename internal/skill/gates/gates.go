@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/haris/virmux/internal/store"
+	"github.com/fx2y/virmux/internal/store"
 )
 
 type Verdict struct {

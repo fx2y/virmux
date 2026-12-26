@@ -13,12 +13,12 @@ import (
 	"strings"
 	"time"
 
-	skillpkg "github.com/haris/virmux/internal/skill"
-	skilleval "github.com/haris/virmux/internal/skill/eval"
-	skillmotif "github.com/haris/virmux/internal/skill/motif"
-	skillrun "github.com/haris/virmux/internal/skill/run"
-	skillspec "github.com/haris/virmux/internal/skill/spec"
-	"github.com/haris/virmux/internal/store"
+	skillpkg "github.com/fx2y/virmux/internal/skill"
+	skilleval "github.com/fx2y/virmux/internal/skill/eval"
+	skillmotif "github.com/fx2y/virmux/internal/skill/motif"
+	skillrun "github.com/fx2y/virmux/internal/skill/run"
+	skillspec "github.com/fx2y/virmux/internal/skill/spec"
+	"github.com/fx2y/virmux/internal/store"
 )
 
 func cmdSkillSuggest(args []string) error {

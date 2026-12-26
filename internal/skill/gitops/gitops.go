@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	skillpkg "github.com/haris/virmux/internal/skill"
+	skillpkg "github.com/fx2y/virmux/internal/skill"
 )
 
 // Exec is the minimal subprocess seam used by git operations.

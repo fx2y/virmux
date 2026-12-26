@@ -10,8 +10,8 @@ import (
 	"sort"
 	"strings"
 
-	skillpkg "github.com/haris/virmux/internal/skill"
-	skillspec "github.com/haris/virmux/internal/skill/spec"
+	skillpkg "github.com/fx2y/virmux/internal/skill"
+	skillspec "github.com/fx2y/virmux/internal/skill/spec"
 )
 
 type RunFeature struct {

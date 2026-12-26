@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/haris/virmux/internal/skill/research"
+	"github.com/fx2y/virmux/internal/skill/research"
 	yaml "gopkg.in/yaml.v2"
 )
 

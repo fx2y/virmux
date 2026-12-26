@@ -7,10 +7,10 @@ import (
 	"strings"
 	"time"
 
-	skillpkg "github.com/haris/virmux/internal/skill"
-	"github.com/haris/virmux/internal/skill/eval"
-	"github.com/haris/virmux/internal/skill/gates"
-	"github.com/haris/virmux/internal/store"
+	skillpkg "github.com/fx2y/virmux/internal/skill"
+	"github.com/fx2y/virmux/internal/skill/eval"
+	"github.com/fx2y/virmux/internal/skill/gates"
+	"github.com/fx2y/virmux/internal/store"
 )
 
 type Store interface {

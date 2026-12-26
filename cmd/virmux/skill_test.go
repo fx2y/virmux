@@ -15,10 +15,10 @@ import (
 	"testing"
 	"time"
 
-	skillrun "github.com/haris/virmux/internal/skill/run"
-	skillspec "github.com/haris/virmux/internal/skill/spec"
-	"github.com/haris/virmux/internal/store"
-	"github.com/haris/virmux/internal/trace"
+	skillrun "github.com/fx2y/virmux/internal/skill/run"
+	skillspec "github.com/fx2y/virmux/internal/skill/spec"
+	"github.com/fx2y/virmux/internal/store"
+	"github.com/fx2y/virmux/internal/trace"
 )
 
 func TestCmdSkillJudgeWritesScoreRowsAndTraceEvent(t *testing.T) {

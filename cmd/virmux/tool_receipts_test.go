@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	trpc "github.com/haris/virmux/internal/transport/rpc"
+	trpc "github.com/fx2y/virmux/internal/transport/rpc"
 )
 
 func TestBuildToolResultPayloadWritesToolIOArtifacts(t *testing.T) {

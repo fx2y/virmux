@@ -1,4 +1,4 @@
-module github.com/haris/virmux
+module github.com/fx2y/virmux
 
 go 1.24.0
 

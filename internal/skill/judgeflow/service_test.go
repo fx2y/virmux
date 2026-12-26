@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	skilljudge "github.com/haris/virmux/internal/skill/judge"
-	"github.com/haris/virmux/internal/store"
-	"github.com/haris/virmux/internal/trace"
+	skilljudge "github.com/fx2y/virmux/internal/skill/judge"
+	"github.com/fx2y/virmux/internal/store"
+	"github.com/fx2y/virmux/internal/trace"
 )
 
 func TestServiceRunStartedEmitFailureStopsWrites(t *testing.T) {

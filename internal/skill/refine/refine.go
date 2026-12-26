@@ -9,9 +9,9 @@ import (
 	"sort"
 	"strings"
 
-	skillpkg "github.com/haris/virmux/internal/skill"
-	skillrun "github.com/haris/virmux/internal/skill/run"
-	skillspec "github.com/haris/virmux/internal/skill/spec"
+	skillpkg "github.com/fx2y/virmux/internal/skill"
+	skillrun "github.com/fx2y/virmux/internal/skill/run"
+	skillspec "github.com/fx2y/virmux/internal/skill/spec"
 	yaml "gopkg.in/yaml.v2"
 )
 

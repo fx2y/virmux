@@ -12,11 +12,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/haris/virmux/internal/agent"
-	"github.com/haris/virmux/internal/store"
-	"github.com/haris/virmux/internal/trace"
-	trpc "github.com/haris/virmux/internal/transport/rpc"
-	"github.com/haris/virmux/internal/vm"
+	"github.com/fx2y/virmux/internal/agent"
+	"github.com/fx2y/virmux/internal/store"
+	"github.com/fx2y/virmux/internal/trace"
+	trpc "github.com/fx2y/virmux/internal/transport/rpc"
+	"github.com/fx2y/virmux/internal/vm"
 )
 
 func TestParseVMRunArgsOverridesCommand(t *testing.T) {

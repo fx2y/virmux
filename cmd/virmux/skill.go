@@ -15,16 +15,16 @@ import (
 	"strings"
 	"time"
 
-	"github.com/haris/virmux/internal/agent"
-	"github.com/haris/virmux/internal/skill/absvc"
-	skilljudge "github.com/haris/virmux/internal/skill/judge"
-	"github.com/haris/virmux/internal/skill/judgeflow"
-	"github.com/haris/virmux/internal/skill/promosvc"
-	skillrun "github.com/haris/virmux/internal/skill/run"
-	skillspec "github.com/haris/virmux/internal/skill/spec"
-	"github.com/haris/virmux/internal/store"
-	"github.com/haris/virmux/internal/trace"
-	"github.com/haris/virmux/internal/vm"
+	"github.com/fx2y/virmux/internal/agent"
+	"github.com/fx2y/virmux/internal/skill/absvc"
+	skilljudge "github.com/fx2y/virmux/internal/skill/judge"
+	"github.com/fx2y/virmux/internal/skill/judgeflow"
+	"github.com/fx2y/virmux/internal/skill/promosvc"
+	skillrun "github.com/fx2y/virmux/internal/skill/run"
+	skillspec "github.com/fx2y/virmux/internal/skill/spec"
+	"github.com/fx2y/virmux/internal/store"
+	"github.com/fx2y/virmux/internal/trace"
+	"github.com/fx2y/virmux/internal/vm"
 )
 
 var skillNameArgRE = regexp.MustCompile(`^[a-z0-9]+(?:-[a-z0-9]+)*$`)

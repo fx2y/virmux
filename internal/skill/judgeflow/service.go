@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	skilljudge "github.com/haris/virmux/internal/skill/judge"
-	"github.com/haris/virmux/internal/skill/rules"
-	skillrun "github.com/haris/virmux/internal/skill/run"
-	"github.com/haris/virmux/internal/store"
+	skilljudge "github.com/fx2y/virmux/internal/skill/judge"
+	"github.com/fx2y/virmux/internal/skill/rules"
+	skillrun "github.com/fx2y/virmux/internal/skill/run"
+	"github.com/fx2y/virmux/internal/store"
 )
 
 type EmitFn func(context.Context, string, map[string]any) error

@@ -9,9 +9,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/haris/virmux/internal/agentd/proto"
-	"github.com/haris/virmux/internal/agentd/tools"
-	trpc "github.com/haris/virmux/internal/transport/rpc"
+	"github.com/fx2y/virmux/internal/agentd/proto"
+	"github.com/fx2y/virmux/internal/agentd/tools"
+	trpc "github.com/fx2y/virmux/internal/transport/rpc"
 )
 
 type Server struct{ reg tools.Registry }

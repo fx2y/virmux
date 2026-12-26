@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	skillpkg "github.com/haris/virmux/internal/skill"
+	skillpkg "github.com/fx2y/virmux/internal/skill"
 )
 
 type fakeExec struct {

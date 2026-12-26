@@ -11,13 +11,13 @@ import (
 	"strings"
 	"time"
 
-	skillpkg "github.com/haris/virmux/internal/skill"
-	skilleval "github.com/haris/virmux/internal/skill/eval"
-	skillgit "github.com/haris/virmux/internal/skill/gitops"
-	skillrefine "github.com/haris/virmux/internal/skill/refine"
-	skillrun "github.com/haris/virmux/internal/skill/run"
-	skillspec "github.com/haris/virmux/internal/skill/spec"
-	"github.com/haris/virmux/internal/store"
+	skillpkg "github.com/fx2y/virmux/internal/skill"
+	skilleval "github.com/fx2y/virmux/internal/skill/eval"
+	skillgit "github.com/fx2y/virmux/internal/skill/gitops"
+	skillrefine "github.com/fx2y/virmux/internal/skill/refine"
+	skillrun "github.com/fx2y/virmux/internal/skill/run"
+	skillspec "github.com/fx2y/virmux/internal/skill/spec"
+	"github.com/fx2y/virmux/internal/store"
 )
 
 func cmdSkillRefine(args []string) error {

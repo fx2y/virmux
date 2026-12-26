@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/haris/virmux/internal/store"
+	"github.com/fx2y/virmux/internal/store"
 )
 
 func TestGateEvalRefusesInvalidVerdictJSON(t *testing.T) {
